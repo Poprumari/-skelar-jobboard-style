@@ -1,10 +1,24 @@
-/* Сховати Employment Type фільтр у Ashby Job Board */
+/* --- HIDE EMPLOYMENT TYPE FILTER --- */
 [data-filter="employmentType"],
-div[class*="EmploymentType"],
+button[data-filter="employmentType"],
+div[data-filter="employmentType"],
 label[for*="employmentType"] {
     display: none !important;
     visibility: hidden !important;
     height: 0 !important;
-    padding: 0 !important;
     margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* --- STYLE FOR CUSTOM BUSINESS UNIT FILTER (to appear above job board) --- */
+#sk-bu-filter-container {
+    margin-bottom: 20px;
+    font-family: inherit;
+}
+
+#sk-bu-filter {
+    padding: 6px 12px;
+    font-size: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
 }
